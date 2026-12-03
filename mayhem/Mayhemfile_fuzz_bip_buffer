@@ -1,0 +1,9 @@
+project: savantenvs/etl
+target: fuzz_bip_buffer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_bip_buffer/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_bip_buffer
+    libfuzzer: true
+    timeout: 5
